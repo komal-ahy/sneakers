@@ -136,6 +136,7 @@ addToCartBtn.addEventListener('click', () => {
   cartCount.classList.remove('hidden');
   cartCount.textContent = cartQty;
   renderCartItem();
+  quantityDisplay.textContent =1;
 });
 
 cartIconBtn.addEventListener('click', e => { e.stopPropagation(); cartBox.classList.toggle('hidden'); });
